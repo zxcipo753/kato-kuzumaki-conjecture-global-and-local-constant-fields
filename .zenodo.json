@@ -1,0 +1,46 @@
+{
+  "title": "Milnor norms and the Kato–Kuzumaki property C₁ᵈ⁺¹ over global and local fields of constants",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-29",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "email": "qianpeng@student.unimelb.edu.au",
+      "affiliations": []
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Peng, Qian",
+      "type": "ContactPerson",
+      "email": "qianpeng@student.unimelb.edu.au",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    }
+  ],
+  "description": "Let F be a finitely generated field of transcendence degree d over a global field or a nonarchimedean local field. For a finite extension B/F and a proper B-scheme X, consider the quotient of the integral Milnor group in degree d+1 by the sum of transfers from closed points of X. The paper gives an argument that a coherent Euler characteristic c kills a class exactly when c is even or the class has zero mod-two signature at each ordering whose real closure has no X-point. When the coherent Euler characteristics generate the unit ideal, the quotient identifies with continuous functions from those orderings to the field of two elements. This gives the Kato–Kuzumaki property C₁ in Milnor degree d+1 exactly for nonreal F, including singular and nonreduced hypersurfaces of positive degree at most the ambient projective dimension. The proof treats the characteristic prime by logarithmic cohomology and includes purely inseparable transfers. Examples exhibit the real obstruction in every positive degree and the necessity of full prime-power multipliers for general proper schemes.",
+  "keywords": [
+    "arithmetic geometry",
+    "Milnor K-theory",
+    "Kato–Kuzumaki conjecture",
+    "Euler characteristics",
+    "real orderings",
+    "logarithmic de Rham–Witt cohomology"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/kato-kuzumaki-conjecture-global-and-local-constant-fields",
+      "scheme": "url",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
