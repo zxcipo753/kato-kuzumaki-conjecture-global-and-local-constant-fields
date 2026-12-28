@@ -36,13 +36,13 @@ The conclusion concerns sums of transfers. It supplies neither a rational point 
 | Location | Main step |
 | --- | --- |
 | Sections 2–5 | Compare compact cohomology with incidence cochains after an extra section. A simultaneous choice of cut points preserves cancellation on quotients. |
-| Section 6 | Identify the reciprocity condition over number fields with the vanishing of the sum of horizontal boundaries. |
+| Section 6 | Display horizontal cells on a smooth model of the ground field and identify reciprocity with the vanishing of the sum of horizontal boundaries. |
 | Sections 7–8 | Retain decomposition groups when choosing point fields and correct the resulting chains on every multiple intersection. |
 | Section 9 | Descend the cyclic norm cokernel with the original prime power in $c$ and account for real sheets at the prime two. |
 | Sections 10–13 | For finite constants take $h=d+1$ and for local constants take $h=d$. In both cases the Milnor degree is $d+1$. The characteristic prime uses logarithmic coefficients, compact duality and a rigid cohomology rank bound. |
 | Section 14 | Treat the separate conventions for real and complex constants. |
 
-This preprint presents a proposed proof. The comparison and descent arguments have not been independently refereed. Earlier preprints cited for context include [the finite-constant case](https://doi.org/10.5281/zenodo.25718842) and [a local-global comparison over number fields](https://doi.org/10.5281/zenodo.25724587). The argument uses published mathematical inputs and does not assume results from those preprints.
+This preprint presents a proposed proof. Section 1.1 discusses the global function field hypersurface case proved by [Gambardella and Shaw](https://arxiv.org/abs/2511.05201), the strong $p$-adic case and tame transfer of [Gambardella and Kartas](https://arxiv.org/abs/2603.01815), and [Gambardella’s results for curves over higher local fields](https://doi.org/10.1007/s00209-025-03921-5). Earlier preprints cited for context include [the finite-constant case](https://doi.org/10.5281/zenodo.25718842) and [a local-global comparison over number fields](https://doi.org/10.5281/zenodo.25724587). The argument uses published mathematical inputs and does not assume results from those preprints.
 
 ## Reproduction
 
@@ -56,10 +56,10 @@ OMP_NUM_THREADS=1 python3 -I -B verify.py
 The verifier uses only the Python standard library. A successful run exits with status zero and ends with
 
 ```text
-PASS 68139 finite checks in 36 groups
+PASS 80786 finite checks in 38 groups
 Scope: finite algebra and incidence models only.
 ```
 
-The prime samples are $2,3,5,7$. The overlap calculation uses absolute models in dimensions zero through six and relative models in dimensions one through six. Other tests cover two-dimensional projective walls and orientations, cyclic orbit sums, invariant lifts, multiplier arithmetic, sign corrections, the hypersurface Euler formula, numerical vanishing bounds, monomial Koszul contractions, finite-field traces and Cartier transposes on Laurent jets.
+The prime samples are $2,3,5,7$. The overlap calculation uses absolute models in dimensions zero through six and relative models in dimensions one through six. For two source simplices with four and five cut copies mapping onto three target copies, the script compares selecting before and after pushforward modulo $p^2$. It also checks that opposite order-$p$ coefficients survive on mismatched copies. Other tests cover two-dimensional projective walls and orientations, cyclic orbit sums, invariant lifts, multiplier arithmetic, sign corrections, the hypersurface Euler formula, numerical vanishing bounds, monomial Koszul contractions, finite-field traces and Cartier transposes on Laurent jets.
 
-These are finite consistency checks. They do not establish the existence of alterations or selected points, comparison isomorphisms, duality, the classification of field classes by cycles or the passage to arbitrary dimensions. The proof of each such step is in the manuscript.
+The count records successful assertions, including repeated evaluations in different parameter loops. These are finite consistency checks. They do not establish the existence of alterations or selected points, comparison isomorphisms, duality, the classification of field classes by cycles or the passage to arbitrary dimensions. The proof of each such step is in the manuscript.

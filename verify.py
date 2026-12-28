@@ -165,6 +165,40 @@ def bounds():
                 check("horizontal shift", unit_piece + t+1+r >= m+r)
 
 
+def cut_selection(p):
+    """Compare the two orders of selection and pushforward in Section 4.1."""
+    q = p*p
+    # Two source simplices above one target. Each list maps its cut copies
+    # onto three target copies, with different fibre sizes and orderings.
+    left, right = (2, 0, 1, 0), (1, 2, 2, 0, 1)
+
+    def push(i, j, a, b):
+        out = [0, 0, 0]
+        for image, weight in ((left[i], a), (right[j], b)):
+            out[image] = (out[image] + weight) % q
+        return out
+
+    for target in range(3):
+        lifts = list(product((i for i, t in enumerate(left) if t == target),
+                             (j for j, t in enumerate(right) if t == target)))
+        check("cut fibres nonempty", bool(lifts), target)
+        for a, b in product(range(q), repeat=2):
+            # First push the uncut coefficients, then select downstairs.
+            expected = [0, 0, 0]
+            expected[target] = (a+b) % q
+            for i, j in lifts:
+                check("simultaneous selection", push(i, j, a, b) == expected,
+                      (p, target, i, j, a, b))
+        # A mismatched pair must fail to cancel even for order-p classes.
+        for i, t in enumerate(left):
+            if t != target:
+                continue
+            for j, u in enumerate(right):
+                if u != target:
+                    check("mismatched cut copies",
+                          push(i, j, p, -p).count(0) == 1, (p, i, j))
+
+
 def orbit_checks(p):
     # Work over Z/p^2 to distinguish a sheet-count from a local degree.
     q = p*p
@@ -172,9 +206,8 @@ def orbit_checks(p):
         x = [(a + i*b) % q for i in range(p)]
         group_sum = [sum(x[(i+j) % p] for j in range(p)) % q for i in range(p)]
         check("split orbit Mackey", group_sum == [sum(x) % q]*p)
+    for a in range(q):
         check("fixed orbit kernel", ((p*a) % q == 0) == (a % p == 0))
-        c = (a+b) % q
-        check("simultaneous selection", [(a+b) % q, 0] == [c, 0])
     # Two cancelling classes placed at distinct copies survive separately.
     vals = (Q(1, p), Q(p-1, p))
     check("inconsistent selection obstruction",
@@ -327,6 +360,7 @@ def main():
     finite_signs()
     for p in PRIMES:
         cartier(p)
+        cut_selection(p)
         orbit_checks(p)
         koszul(p, 3)
         for d in range(7):

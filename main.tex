@@ -32,7 +32,7 @@
 \displaywidowpenalty=10000
 \title{Milnor norms and the Kato--Kuzumaki property \(C_1^{d+1}\)\\[2pt]
 over global and local fields of constants}
-\author{Qian Peng\thanks{Corresponding author. Email: \texttt{qianpeng@student.unimelb.edu.au}} \and Peiwei Wu}
+\author{Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.} \and Peiwei Wu}
 \date{December 29, 2026}
 
 \begin{document}
@@ -185,16 +185,40 @@ fields and totally imaginary number fields
 Izquierdo's local-global method gives the number field criterion at
 real places and, over global fields of characteristic \(p\), a quotient
 of \(p\)-power exponent for the hypersurfaces in question
-\cite[Corollary~1.9 and Theorem~1.18]{Izq}. The exponent bound leaves
-the characteristic prime to be treated. The distinction between index
-and coherent Euler characteristic already plays a central role in
-\cite{ELW,Wit}.
+\cite[Corollary~1.9 and Theorem~1.18]{Izq}.
+Gambardella and Shaw subsequently settled the remaining characteristic
+prime for these hypersurfaces. They prove \(C_1^1\) for \(\F_p((t))\)
+and \(\Q_p\) \cite[Proposition~A.1]{GS} and combine the local result
+with a local-global principle to prove \(C_1^1\) for \(\F_p(x)\)
+\cite[Theorem~A.7 and Proposition~A.8]{GS}. The quantifier over all
+finite extensions of \(\F_p(x)\) gives exactly the global function field
+case of Corollary~\ref{hyp} when \(d=0\). In more variables their
+Theorem~A gives \(C_n^1\) for \(\F_p(x_1,\ldots,x_n)\), with Milnor
+degree one and degree bound \(m^n\le N\).
+
+The distinction between index and coherent Euler characteristic is
+central to \cite{ELW,Wit}. Gambardella and Kartas
+\cite[Theorems~4.5 and~4.6]{GK} prove that the strong \(C_1^0\)
+property passes from the residue field to a tame field with divisible
+value group, and establish strong \(C_1^1\) for \(\Q_p\). The latter
+includes the coherent multiplier of Theorem~\ref{main} over every
+finite extension of \(\Q_p\). The former gives the point-degree bound
+that we prove directly in \S\ref{s7}.
 
 For the function field of a smooth projective curve over a \(p\)-adic
 field, Izquierdo and Lucchini Arteche \cite[Main Theorems~1 and~2]{ILA}
 obtain generation in \(K_2\) for \(m^2\le N\), and for \(m\le N\) if the
-curve has a point over the maximal unramified extension. Their transfer
-principle \cite[Theorem~4.1 and Corollary~4.4]{Transfer} requires norm
+curve has a point over the maximal unramified extension.
+Gambardella \cite[Theorems~A and~C]{Gam} treats curves over higher
+local fields of height \(r\) with \(p\)-adic first local field. In
+Milnor degree \(r+1\) he obtains the bound \(m^{r+1}\le N\) in general
+and improves it under ramification and point hypotheses, reaching
+\(m\le N\) when the curve has a rational point. Here \(r\) measures
+the height of the constant field tower. The curve has transcendence
+degree one throughout.
+
+The transfer principle of Izquierdo and Lucchini Arteche
+\cite[Theorem~4.1 and Corollary~4.4]{Transfer} requires norm
 hypotheses over algebraic extensions of smaller cohomological dimension.
 The zero-cycle hypothesis in that corollary would itself require proof.
 Our argument instead constructs fields of controlled point degree at
@@ -394,8 +418,8 @@ slice where the sum of the parameter values is one. For ordered weights
 we use equivalence of valuations, with the induced ordering of the
 value group. For \(M/B\) Galois, restriction identifies exactly the orbits, by conjugacy of
 prolongations. Distinct cells upstairs have disjoint relative interiors as sets of
-valuations, by their centres. Boundary subcomplexes in these quotient complexes will be used
-as finite subsets of the space of valuations of \(B\). We spell out the refinement argument
+valuations, by their centres. We thus view the quotient boundaries
+as finite subcomplexes in the space of valuations of \(B\). We spell out the refinement argument
 because a rational rank count at a closed point alone would not suffice for an arbitrary
 face.
 
@@ -884,7 +908,7 @@ equals the functional of the image cycle whenever these full cones map onto thei
 pieces.
 
 More explicitly, pull a compatible family back to the source, computing at the inverse open
-by proper pullback. The incidence preimage of its target value pulls to a incidence preimage
+by proper pullback. The incidence preimage of its target value pulls to an incidence preimage
 of that source value. Pairing and \S\ref{s3.4} give the claimed equality. Extra components
 can be omitted for this calculation and then restored by extension by zero. All instances
 below of omitting components are subpairs of strict semistable pairs or their indicated
@@ -1157,9 +1181,70 @@ sums the finite local invariants. Suppose \(d>0\).
 
 \subsection{The horizontal equation}\label{s6.1}
 
-Let \(C^{\mathrm{hor}}\) denote the horizontal subcomplex, with its augmentation. It can
-equally be calculated on regular projective models of the generic field over \(k\) with
-strict crossing divisor, by characteristic-zero resolution, graph closure and \S\ref{s2.2}.
+Let \(C^{\mathrm{hor}}\) denote the horizontal subcomplex, with its
+augmentation. For the tests in \S\ref{s6.2} we must display any finite
+collection of horizontal cells, after subdivision, on a smooth projective
+\(k\)-model of \(B\) with strict normal crossings boundary. A cell may
+first be given on a singular quotient where the branch parameters
+of \S\ref{s2.2} need not exist.
+
+\paragraph{Horizontal cells on a model of \(B\).}
+Take a common upper model as in \S\ref{s2.1} and work on its generic
+fibre \(Y\), with function field \(M\). Write \(G=\Gal(M/B)\) and
+\(\pi\colon Y\to Q=Y/G\). Let \(y\) be the generic point of an
+\(r\)-fold boundary intersection, \(x=\pi(y)\), and let
+\(t_1,\ldots,t_r\) be the branch parameters at \(y\). For each incident
+colour \(i\) take the reduced sum of the divisors of that colour.
+This is an invariant Cartier divisor. Its ideal is principal on the
+semilocal ring at the finite fibre over \(x\), since every invertible
+module over a semilocal ring is free of rank one. Choose a generator
+\(a_i\) there and put
+\[
+       f_i=\prod_{g\in G}g(a_i)\in B^\times,\qquad
+       \pi^* f_i=\varepsilon_i t_i^{|G|}
+       \quad\text{in }\mathcal O_{Y,y},\quad
+       \varepsilon_i\in\mathcal O_{Y,y}^{\times}.
+\]
+Indeed every translate generates the same ideal, and only one branch
+of that colour passes through \(y\). The product is regular near \(x\)
+on the quotient by invariance and finiteness of \(\pi\).
+
+Resolve \(Q\) projectively in characteristic zero, including in the
+strict normal crossings boundary on the resolution \(W\) the inverse
+boundary and the supports of the divisors of all the \(f_i\) for the
+finitely many strata in use. Consider a positive independent weight
+at \(y\) and the centre \(w\) of its restriction to \(B\) on \(W\).
+The \(r\) values of the \(f_i\) are rationally independent. At \(w\)
+each \(f_i\) is a monomial in the boundary equations times a unit,
+so at least \(r\) branches pass through \(w\). On the other hand
+\(\overline{\{w\}}\) dominates \(\overline{\{x\}}\), and finiteness
+of \(\pi\) gives \(\operatorname{codim}_Q x=r\). Thus
+\[
+ r\le \#\{\text{branches at }w\}
+   \le \operatorname{codim}_W w\le r.
+\]
+Hence \(w\) is the generic point of an \(r\)-fold stratum. The order
+matrix of the \(f_i\) there has rank \(r\), so the branch parameters
+at \(w\) have independent values. The unique minimum argument of
+\S\ref{s2.2} identifies the restricted valuation with the monomial
+valuation in those parameters.
+
+Resolve the graph closure of \(Y\dashrightarrow W\) equivariantly
+with both inverse boundaries. By \S\ref{s2.2}
+its cones subdivide the old cones of \(Y\). On each full piece choose
+an independent interior weight. The preceding argument identifies the
+image of its generic stratum on \(W\). Pullback of the parameters there
+gives a single full-rank order matrix on the piece, since the orders
+along its branches are fixed. This describes restriction for all
+independent interior weights and hence on the closed real piece by
+continuity. Applying the same construction to the faces and refining
+the finitely many rational images on \(W\) as in \S\ref{s2.2} gives
+a common subdivision. Conjugacy of prolongations identifies precisely
+the \(G\)-orbits, so no piece is counted twice on passing to the
+quotient. Conversely a smooth pair for \(B\) is read on an upper
+model by \S\ref{s2.1} and the refinement argument of \S\ref{s2.2}.
+
+\paragraph{The relative summands.}
 Modulo horizontals, the absolute complex is the direct sum of the relative local complexes
 at the finite places. Here are details about fields in this assertion.
 
@@ -1264,8 +1349,10 @@ Bertini. Every rational horizontal subdivision is displayed by proper modificati
 Thus \eqref{e10} acts on finite horizontal top cycles by ordinary cochain evaluation. These
 tests separate all such cycles with coefficients in \(A\).
 
-Explicitly, choose a display of the cycle, include one extra transverse section, and choose
-any top coefficient indicator. It gives a top cohomology class. Under refinements the maps
+Explicitly, display a nonzero cycle on a smooth projective model of \(B\)
+by \S\ref{s6.1}, include one extra transverse section and take the
+indicator of an oriented top piece with nonzero coefficient in \(A\).
+It gives a top cohomology class pairing to that coefficient. Under refinements the maps
 on degree-\(d\) cohomology onto this group are surjective since old top cycles embed by
 signed subdivision and extension by zero, with primitive image on integral chains (one can
 read an old coefficient on a single piece). Equivalently an old top indicator lifts by
@@ -1289,8 +1376,10 @@ the new vertical vertex placed first. On generic cohomology it is pullback of th
 constant cochain, by proper base change on the horizontal intersections. With the same
 incidence ordering it has a single common sign at every place.
 
-For a general local class use its presentation on an upper pair in \S\ref{s4.2}, dominating
-the chosen generic compactification with inverse boundary included. Proper pullback of the
+For a finite tuple of local classes first display all its horizontal
+faces on one smooth projective model of \(B\) as in \S\ref{s6.1}. Use the
+presentations of \S\ref{s4.2} on upper pairs dominating this
+compactification with inverse boundary included. Proper pullback of the
 horizontal cochain uses the ordered component rule, and the local transfer sums the
 resulting faces. Thus no residue degree occurs in the global sum. For a test or class
 defined first on different opens one takes a common smaller open and uses extension by zero.
@@ -1348,6 +1437,14 @@ with nonzero divisible value group, all finite extensions unramified, and perfec
 unramified means the separable residue degree accounts for the entire degree. We claim that
 \(X_M\) has a point over an extension of degree of \(\ell\)-valuation at most \(a\).
 
+This bound is a special case of Gambardella and Kartas
+\cite[Theorem~4.5]{GK}. Indeed \(M\) is tame, and the index divisibility
+proved below for \(u\) holds over each of its finite extensions, giving
+strong \(C_1^0\). If the gcd of the point degrees divides \(c\), some
+degree has \(\ell\)-valuation at most \(a\). We prove this bound directly
+using compatible centres on projective models, then choose the subgroup
+with prescribed image.
+
 Pass to the fixed field of an \(\ell\)-Sylow of its absolute group. These properties persist
 by the unramified correspondence and stability of PAC under algebraic extension. Finite
 point data descend to a finite stage of degree prime to \(\ell\), by descending a defining
@@ -1394,9 +1491,23 @@ form a directed union in \(M(Z)\) which is a valuation ring, since the graphs to
 P^1\) put either each function or its inverse in the union. It extends the given valuation
 ring, with residue \(u'\subset b^*\).
 
-For the unramified lift \(M_b/M\), choose in a henselization of the valued function field
-the unramified factor corresponding to \(u'b\subset b^*\), then restrict to the compositum.
-The residue there is \(u'b\). Thus \(b\) is existentially closed in it. A nonzero divisible
+Write \(F_0=M(Z)\) with this valuation and let \(F_0^h\) be its
+henselization, which still has residue field \(u'\). Let \(M_b/M\)
+be the unramified lift of \(b/u\). The finite étale algebra over the
+valuation ring defining this lift remains finite étale over the
+valuation ring of \(F_0^h\). Its special fibre is \(u'\otimes_u b\).
+The two embeddings into \(b^*\) select the field quotient \(u'b\)
+of this tensor product by multiplication. By henselianity the
+corresponding factor of
+\[
+                       F_0^h\otimes_M M_b
+\]
+is an unramified field extension of \(F_0^h\) with residue field
+\(u'b\). Inside this factor restrict the valuation to the compositum
+of the images of \(F_0\) and \(M_b\). Its residue field contains both
+\(u'\) and \(b\) and is contained in \(u'b\), hence equals \(u'b\).
+Since \(b\preccurlyeq b^*\) and \(b\subseteq u'b\subseteq b^*\),
+\(b\) is existentially closed in this residue field. A nonzero divisible
 ordered group is existentially closed in every ordered group extension by passing to the
 divisible hull and using quantifier elimination. The field \(M_b\) is tame by the
 hypotheses. The existential assertion of Kuhlmann's tame field theorem
@@ -1760,7 +1871,10 @@ algebraic over the constants. Thus a \(p\)-basis of the constants stays independ
 separability criterion. This applies to all upper fields after taking full constants.
 
 \paragraph{Norms in top degree.}
-For a finite purely inseparable \(D/B\), the norm on \(K_n\) is an isomorphism. First take
+For a finite purely inseparable \(D/B\), the norm on \(K_n\) is an isomorphism.
+Gambardella and Shaw \cite[Lemma~A.5]{GS} prove surjectivity in every
+degree at least the \(p\)-rank. We give a direct argument for both
+directions in degree \(n\). First take
 \(P=B^{1/p^r}\). The \(p^r\)-power isomorphism \(P\to B\) induces a map \(\rho\) with
 \(\res\,\rho=p^{rn}\) on symbols. As \(N\res=p^{rn}\) on \(K_n(B)\), we get
 \(p^{rn}N=p^{rn}\rho\). Cancel by Izhboldin's no-\(p\)-torsion theorem \cite{Izh}.
@@ -2261,8 +2375,12 @@ an alteration even at \(p\). Second, the tests used to recognize zero can be mad
 arbitrarily small open without a resolution of that open.
 
 \paragraph{Pullback on compact cohomology.}
-Take a character of \(\mathcal M(B)\). It extends from the image in one \(M(U)\) on a
-cofinal smooth affine open, by compactness and continuous character extension. Choose an
+Give each \(M(V)=\varprojlim_b H_c^h(V,\Z/\ell^b)\) the inverse
+limit topology with discrete coefficient groups. A continuous
+character of \(\mathcal M(B)\) has open kernel, hence factors through
+the image in one such coefficient group on a smooth affine \(U\),
+by directedness. Extend it to that discrete group by divisibility of
+\(A\) and pull it back to \(M(U)\). Choose an
 alteration as in \S\ref{s10.2} with the reduced inverse remainder a strict boundary, and
 denote the inverse open by \(U'\). The pullback \(M(U)\to M(U')\) is injective. The source
 is torsion-free and maps into geometric compact cohomology in degree \(h\) by affine lower
@@ -2297,8 +2415,26 @@ descent on the opens, using nilpotent invariance. All the proper maps here are m
 inverse of the original open. The geometric comparison commutes with that pullback. Thus no
 resolution of a further shrinking is needed for this injection.
 
-Extend the character to \(M(U')\) and then use extension by zero from a pair with the extra
-section. By \S\ref{s12} this expresses the original field element as a transfer of a
+\paragraph{Continuous extension.}
+The inverse open \(U'\) need not be affine. The continuous injection
+just proved identifies the compact group \(M(U)\) homeomorphically
+with its image \(I\) in the Hausdorff group \(M(U')\). Thus the
+character \(\chi_I\) transported to \(I\) has open kernel in \(I\).
+For the coefficient projections \(\rho_b\) this gives
+\[
+ I\cap\ker\rho_b\subseteq\ker\chi_I
+ \quad\text{for some }b,\qquad
+ \rho_b\colon M(U')\longrightarrow H_c^h(U',\Z/\ell^b),
+\]
+since a finite intersection of projection kernels contains the kernel
+at the largest length. The character therefore descends to
+\(\rho_b(I)\). Divisibility of \(A\) extends it to the entire
+discrete coefficient group. Pullback along \(\rho_b\) gives the
+required continuous extension on \(M(U')\). This uses no finiteness
+of the arithmetic coefficient groups on \(U'\).
+
+Compose this character with extension by zero from the open obtained
+by adding the extra section. By \S\ref{s12} this expresses the original field element as a transfer of a
 rational cycle functional \eqref{e6}, with the dimensions and shifts of \S\ref{s10.2}. For
 any proper map used with these functionals, \eqref{e17} computes the compact pullback on the
 compatible families by restricting first to finite maps on smaller opens. The proper-pair
@@ -2393,16 +2529,21 @@ convention without changing the real obstruction.
 
 \section*{Scope of the finite calculations}
 The accompanying program checks finite instances of the incidence
-identities and the arithmetic of the coefficient maps. In particular it
-tests the two directions of the correction in \S\ref{s8} on simplices,
+identities and the arithmetic of the coefficient maps. For the selection
+in \S\ref{s4.1} it compares the two orders of selection and pushforward
+for two maps onto three cut copies. It also checks that opposite
+coefficients can fail to cancel when the choices disagree. It tests
+the two directions of the correction in \S\ref{s8} on simplices,
 the Koszul contraction in the monomial calculation and the Cartier
 transpose on truncated Laurent expansions. These are consistency checks.
 The geometric constructions, comparison isomorphisms and descent in
 arbitrary dimension are arguments in the text.
 
+\begin{samepage}
 \section*{Author contributions and use of AI}
 Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
 
+\end{samepage}
 \begin{thebibliography}{99}
 \small
 \setlength{\itemsep}{2.5pt plus 1pt}
@@ -2438,6 +2579,21 @@ M.~D. Fried and M.~Jarden,
 \doi{10.1007/978-3-540-77270-5}{\emph{Field Arithmetic}}, 3rd ed.,
 Ergebnisse der Mathematik und ihrer Grenzgebiete (3), vol.~11,
 Springer, Berlin, 2008.
+
+\bibitem{Gam}
+F.~Gambardella,
+\doi{10.1007/s00209-025-03921-5}{Kato--Kuzumaki's properties for function fields over higher local fields},
+\emph{Math. Z.} \textbf{312} (2026), no.~1, Paper No.~34.
+
+\bibitem{GK}
+F.~Gambardella and K.~Kartas,
+Transfer principles and the Kato--Kuzumaki conjecture,
+\href{https://arxiv.org/abs/2603.01815}{arXiv:2603.01815} (2026).
+
+\bibitem{GS}
+F.~Gambardella and H.~C. Shaw,
+Stability of the Kato--Kuzumaki's properties under field extensions,
+\href{https://arxiv.org/abs/2511.05201}{arXiv:2511.05201} (2025, revised 2026).
 
 \bibitem{GL}
 T.~Geisser and M.~Levine, The \(K\)-theory of fields in characteristic \(p\),
