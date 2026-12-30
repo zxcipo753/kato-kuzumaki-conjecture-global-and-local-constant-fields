@@ -2,7 +2,7 @@
   "title": "Milnor norms and the Kato–Kuzumaki property C₁ᵈ⁺¹ over global and local fields of constants",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-28",
+  "publication_date": "2026-12-29",
   "language": "eng",
   "creators": [
     {
@@ -42,5 +42,5 @@
       "relation": "isSupplementTo"
     }
   ],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }

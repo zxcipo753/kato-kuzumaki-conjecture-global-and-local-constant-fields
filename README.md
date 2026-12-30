@@ -1,6 +1,6 @@
 # Milnor norms and the Kato–Kuzumaki property $C_1^{d+1}$ over global and local fields of constants
 
-Qian Peng and Peiwei Wu · First released December 28, 2026
+Qian Peng and Peiwei Wu · First released December 29, 2026
 
 Correspondence to [Qian Peng](mailto:qianpeng@student.unimelb.edu.au)
 

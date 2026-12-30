@@ -2,7 +2,7 @@ cff-version: 1.2.0
 type: software
 message: "Please cite the accompanying preprint for the mathematical results and this repository for the finite calculations."
 title: "Milnor norms and the Kato–Kuzumaki property C₁ᵈ⁺¹ over global and local fields of constants"
-date-released: "2026-12-28"
+date-released: "2026-12-29"
 repository-code: https://github.com/zxcipo753/kato-kuzumaki-conjecture-global-and-local-constant-fields
 authors:
   - family-names: Peng
