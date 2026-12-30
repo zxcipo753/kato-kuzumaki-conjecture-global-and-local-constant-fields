@@ -2,8 +2,7 @@
   "title": "Milnor norms and the Kato–Kuzumaki property C₁ᵈ⁺¹ over global and local fields of constants",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-29",
-  "version": "1.0.1",
+  "publication_date": "2026-12-28",
   "language": "eng",
   "creators": [
     {
@@ -27,7 +26,7 @@
       "affiliations": []
     }
   ],
-  "description": "Let F be a finitely generated field of transcendence degree d over a global field or a nonarchimedean local field. For a finite extension B/F and a proper B-scheme X, consider the quotient of the integral Milnor group in degree d+1 by the sum of transfers from closed points of X. The paper gives an argument that a coherent Euler characteristic c kills a class exactly when c is even or the class has zero mod-two signature at each ordering whose real closure has no X-point. When the coherent Euler characteristics generate the unit ideal, the quotient identifies with continuous functions from those orderings to the field of two elements. This gives the Kato–Kuzumaki property C₁ in Milnor degree d+1 exactly for nonreal F, including singular and nonreduced hypersurfaces of positive degree at most the ambient projective dimension. The proof treats the characteristic prime by logarithmic cohomology and includes purely inseparable transfers. Examples exhibit the real obstruction in every positive degree and the necessity of full prime-power multipliers for general proper schemes.",
+  "description": "A field finitely generated of transcendence degree d over a global or nonarchimedean local field has the Kato–Kuzumaki property C₁ in Milnor degree d+1 exactly when it is nonreal. For every finite extension B, every proper B-scheme X and every coherent Euler characteristic c on X, the multiple of a Milnor class by c is a sum of point norms exactly when c is even or the class has zero mod-two signature at every ordering whose real closure has no X-point. When the Euler characteristics generate the unit ideal, the quotient by point norms is the group of continuous mod-two functions on those orderings. The argument includes the characteristic prime and inseparable transfers. First released December 28, 2026. The source revision of December 30, 2026 adds the criterion for Cᵢ in Milnor degree q over finitely generated fields of transcendence degree h over a finite field. The criterion is i+q ≥ h+1 for all nonnegative i and q, with a bound for systems of forms and sharp examples for powers of a common prime.",
   "keywords": [
     "arithmetic geometry",
     "Milnor K-theory",
@@ -42,5 +41,6 @@
       "scheme": "url",
       "relation": "isSupplementTo"
     }
-  ]
+  ],
+  "version": "1.0.2"
 }
