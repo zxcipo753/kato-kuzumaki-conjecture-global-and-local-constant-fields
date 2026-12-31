@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 type: software
 message: "Please cite the accompanying preprint for the mathematical results and this repository for the finite calculations."
-title: "Milnor norms and the Kato–Kuzumaki property C₁ᵈ⁺¹ over global and local fields of constants"
+title: "Milnor point norms and the Kato–Kuzumaki property C₁^q over global and local fields of constants"
+version: "1.1.0"
 date-released: "2026-12-29"
 repository-code: https://github.com/zxcipo753/kato-kuzumaki-conjecture-global-and-local-constant-fields
 authors:
@@ -14,7 +15,7 @@ authors:
     orcid: "https://orcid.org/0009-0008-3096-1669"
 preferred-citation:
   type: unpublished
-  title: "Milnor norms and the Kato–Kuzumaki property C₁ᵈ⁺¹ over global and local fields of constants"
+  title: "Milnor point norms and the Kato–Kuzumaki property C₁^q over global and local fields of constants"
   authors:
     - family-names: Peng
       given-names: Qian
@@ -26,7 +27,6 @@ preferred-citation:
   year: 2026
   month: 12
   url: "https://github.com/zxcipo753/kato-kuzumaki-conjecture-global-and-local-constant-fields"
-  notes: "First released December 28, 2026. The source revision of December 30, 2026 adds Theorem 1.5."
 keywords:
   - Milnor K-theory
   - Kato–Kuzumaki conjecture

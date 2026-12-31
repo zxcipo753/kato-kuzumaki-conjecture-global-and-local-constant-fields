@@ -1,5 +1,5 @@
 {
-  "title": "Milnor norms and the Kato–Kuzumaki property C₁ᵈ⁺¹ over global and local fields of constants",
+  "title": "Milnor point norms and the Kato–Kuzumaki property C₁^q over global and local fields of constants",
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-29",
@@ -26,7 +26,7 @@
       "affiliations": []
     }
   ],
-  "description": "A field finitely generated of transcendence degree d over a global or nonarchimedean local field has the Kato–Kuzumaki property C₁ in Milnor degree d+1 exactly when it is nonreal. For every finite extension B, every proper B-scheme X and every coherent Euler characteristic c on X, the multiple of a Milnor class by c is a sum of point norms exactly when c is even or the class has zero mod-two signature at every ordering whose real closure has no X-point. When the Euler characteristics generate the unit ideal, the quotient by point norms is the group of continuous mod-two functions on those orderings. The argument includes the characteristic prime and inseparable transfers. First released December 28, 2026. The source revision of December 30, 2026 adds the criterion for Cᵢ in Milnor degree q over finitely generated fields of transcendence degree h over a finite field. The criterion is i+q ≥ h+1 for all nonnegative i and q, with a bound for systems of forms and sharp examples for powers of a common prime.",
+  "description": "First released on 2026-12-29 (v1 DOI: 10.5281/zenodo.25725128; Theorem 1.5 and Section 15 added December 30, 2026). A field F finitely generated of transcendence degree d over a global or nonarchimedean local field has the Kato–Kuzumaki property C₁^q precisely when F is nonreal and q ≥ d+1. For a finite extension B/F, a proper B-scheme X and a coherent Euler characteristic c on X, a class z in Milnor degree d+1 satisfies the following criterion. The multiple cz is a sum of point norms exactly when c is even or z has zero mod-two signature at every ordering whose real closure has no X-point. When the Euler characteristics generate the unit ideal, signatures identify the quotient with the continuous mod-two functions on those orderings. The argument includes the characteristic prime and inseparable transfers. For fields finitely generated of transcendence degree h over a finite field, Cᵢ^q holds exactly for i+q ≥ h+1. The bound for systems of forms in this range is sharp on the line i+q = h+1 with i ≥ 1 for positive powers of a common prime.",
   "keywords": [
     "arithmetic geometry",
     "Milnor K-theory",
@@ -42,5 +42,6 @@
       "relation": "isSupplementTo"
     }
   ],
-  "version": "1.0.3"
+  "version": "1.1.0",
+  "license": "cc-by-4.0"
 }
